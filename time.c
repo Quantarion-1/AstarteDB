@@ -56,5 +56,4 @@ int main(void){
     printf("Unix Timestamp: %llu\n", unix_seconds);
 
     return 0;
->>>>>>> a33ae3c3d8c297818dc8689a5c635f50222edec1
 }
