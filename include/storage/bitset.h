@@ -37,10 +37,11 @@ typedef struct {
 
 typedef struct {
     Chunk *chunks;
+    uint64_t* busy_bits;
+
     size_t chunks_count;
     size_t busy_chunks;
     size_t capacity;
-    uint64_t* busy_bits;
 } BitSet;
 
 typedef struct {
